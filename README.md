@@ -10,6 +10,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0027-remove-element](https://github.com/mathur407yash/LeetCode/tree/master/0027-remove-element) |
 | [0217-contains-duplicate](https://github.com/mathur407yash/LeetCode/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/mathur407yash/LeetCode/tree/master/0229-majority-element-ii) |
+| [0775-global-and-local-inversions](https://github.com/mathur407yash/LeetCode/tree/master/0775-global-and-local-inversions) |
 | [1929-concatenation-of-array](https://github.com/mathur407yash/LeetCode/tree/master/1929-concatenation-of-array) |
 ## Hash Table
 |  |
@@ -46,4 +47,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [0229-majority-element-ii](https://github.com/mathur407yash/LeetCode/tree/master/0229-majority-element-ii) |
+## Math
+|  |
+| ------- |
+| [0775-global-and-local-inversions](https://github.com/mathur407yash/LeetCode/tree/master/0775-global-and-local-inversions) |
 <!---LeetCode Topics End-->
